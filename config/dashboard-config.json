@@ -1,0 +1,71 @@
+{
+  "hospitalName": "Meridian Regional Medical Center",
+  "facilityCode": "MRMC-OPS",
+  "defaultPageSize": 25,
+  "maxPageSize": 100,
+  "searchDebounceMs": 0,
+  "standardDatasetSize": 180,
+  "largeDatasetSize": 10000,
+  "slowFilterWarningMs": 10,
+  "slowRenderWarningMs": 15,
+  "defaultSortField": "timeSlot",
+  "defaultSortDirection": "asc",
+  "timingBudgets": {
+    "filterMaxMs": 10,
+    "renderMaxMs": 15,
+    "conflictDetectionMaxMs": 25,
+    "totalInteractionMaxMs": 25,
+    "coldLoadMaxMs": 45
+  },
+  "persistence": {
+    "storageKey": "mrmc_hospital_dashboard_v1",
+    "syncUrl": true,
+    "syncLocalStorage": true,
+    "maxSavedBookings": 500
+  },
+  "slotRules": {
+    "slotIntervalMinutes": 15,
+    "clinicStartHour": 8,
+    "clinicEndHour": 19,
+    "maxBookingsPerDoctorSlot": 1,
+    "maxBookingsPerRoomSlot": 1,
+    "allowSamePatientDoubleBooking": false,
+    "inactiveStatuses": [
+      "Cancelled",
+      "Completed"
+    ],
+    "urgentDepartments": [
+      "Emergency Triage"
+    ],
+    "urgentAppointmentTypes": [
+      "Urgent Triage",
+      "Surgical Pre-Op"
+    ],
+    "urgentWaitThresholdMinutes": 20
+  },
+  "departments": [
+    "Cardiology",
+    "Neurology",
+    "Orthopedics",
+    "Pediatrics",
+    "Oncology",
+    "Dermatology",
+    "General Medicine",
+    "Emergency Triage"
+  ],
+  "statuses": [
+    "Confirmed",
+    "Checked In",
+    "Pending",
+    "Completed",
+    "Cancelled"
+  ],
+  "appointmentTypes": [
+    "Initial Consultation",
+    "Follow-Up",
+    "Diagnostic Lab",
+    "Surgical Pre-Op",
+    "Urgent Triage",
+    "Telehealth"
+  ]
+}

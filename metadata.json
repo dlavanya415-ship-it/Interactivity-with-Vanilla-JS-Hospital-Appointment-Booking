@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Clinical Ops — Hospital Appointment Dashboard",
+  "description": "Zero-library Vanilla JavaScript hospital appointment booking dashboard with real-time filtering, external JSON configuration, and execution timing telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
